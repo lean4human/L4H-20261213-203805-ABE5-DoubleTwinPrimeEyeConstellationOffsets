@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The \"twin-prime eyes\" correspond to prime constellations p + {0, k-1, k+1, 2k-2, 2k, 3k-1} (for the \"down-left\" twin eye), respectively p + {0, k-1, k+1, 2k, 2k+2, 3k+1} for the \"down-right\" twin eyes. Here, p is the smallest prime of the constellation, equal to n_1-k in the above notations. - _M. F. Hasler_, Nov 21 2026",
+      "id": "source-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ k p : ℕ, 5 ≤ k → 0 < p →\n    (strictDoubleTwinPrimeEye k (p + k) (p + 2 * k - 1) ↔ downLeftPrimes p k) ∧\n    (strictDoubleTwinPrimeEye k (p + k) (p + 2 * k + 1) ↔ downRightPrimes p k)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-4169311b73fd1d65f190248a4de8e6069df3b24b",
+  "reading": {
+    "en": {
+      "contribution": "The equivalences reduce the search in both orientations to six primality checks per candidate.",
+      "credit": "M. F. Hasler stated both constellations in the November 2026 comment on Li Jingtao’s OEIS entry.",
+      "motivation": "The equivalences reduce the search in both orientations to six primality checks per candidate.",
+      "statement": "Let $k\\ge5$ and $p>0$, with smaller center $n_1=p+k$. For the larger center $p+2k-1$, the eye conditions hold exactly when every number in $p+\\{0,k-1,k+1,2k-2,2k,3k-1\\}$ is prime. For the larger center $p+2k+1$, the same equivalence holds for $p+\\{0,k-1,k+1,2k,2k+2,3k+1\\}$.",
+      "title": "Prime constellation offsets of strict double twin prime eyes"
+    },
+    "zh": {
+      "contribution": "两个等价关系将每个方向的候选图形化为六项素数检查。",
+      "credit": "M. F. Hasler 在 Li Jingtao 的整数数列百科条目中给出了两种方向的素数组。",
+      "motivation": "两个等价关系将每个方向的候选图形化为六项素数检查。",
+      "statement": "设 $k\\ge5$、$p>0$，较小中心为 $p+k$。当较大中心为 $p+2k-1$ 时，图形条件等价于 $p+\\{0,k-1,k+1,2k-2,2k,3k-1\\}$ 中每个数均为素数。当较大中心为 $p+2k+1$ 时，图形条件等价于 $p+\\{0,k-1,k+1,2k,2k+2,3k+1\\}$ 中每个数均为素数。",
+      "title": "严格双孪生素数图形的素数组偏移"
+    }
+  },
+  "repository": "lean4human/L4H-20261213-203805-ABE5-DoubleTwinPrimeEyeConstellationOffsets",
+  "review_scope": {
+    "boundary_cases": "Width at least five makes both orientations distinct and all offsets nonnegative.",
+    "correspondence": {
+      "conclusion": "Let $k\\ge5$ and $p>0$, with smaller center $n_1=p+k$. For the larger center $p+2k-1$, the eye conditions hold exactly when every number in $p+\\{0,k-1,k+1,2k-2,2k,3k-1\\}$ is prime. For the larger center $p+2k+1$, the same equivalence holds for $p+\\{0,k-1,k+1,2k,2k+2,3k+1\\}$.",
+      "correspondence": "The center substitution gives two independent equivalences. The two repeated prime tests in each orientation reduce the eight neighbors to six distinct tests. The equivalences hold even when the smallest neighbor equals five.",
+      "definitions": "The Lean predicates list the individual primality tests for each orientation.",
+      "hypotheses": "The width is at least five. The smallest candidate neighbor is a positive integer. Both centers require prime neighbors at horizontal and vertical offsets.",
+      "reviewer": "site-review--04i5g_n5VstslF3OkEplx-G-eIpcdS7kRPgI_1VHgg",
+      "scope": "Comments, prime constellation offsets, line 13",
+      "source_statement": "The \"twin-prime eyes\" correspond to prime constellations p + {0, k-1, k+1, 2k-2, 2k, 3k-1} (for the \"down-left\" twin eye), respectively p + {0, k-1, k+1, 2k, 2k+2, 3k+1} for the \"down-right\" twin eyes. Here, p is the smallest prime of the constellation, equal to n_1-k in the above notations. - _M. F. Hasler_, Nov 21 2026"
+    },
+    "dependencies": "Mathlib natural number arithmetic and primality.",
+    "domains": "Natural widths and centers. Primality is Mathlib Nat.Prime.",
+    "nonvacuity": "The width thirteen source example has smallest neighbor five and centers eighteen and thirty.",
+    "preparer": "site-publication-4169311b73fd1d65f190248a4de8e6069df3b24b",
+    "reviewer": "site-review--04i5g_n5VstslF3OkEplx-G-eIpcdS7kRPgI_1VHgg",
+    "source_sha256": "c140c3353564d275788af58e3da59ccd358983cc63fc8b14e18bfa4875fca948",
+    "target_digest": "862feaa630172930b1065dcdd83cec405be7cb46c1b4b43701a834bbea69d821"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "M. F. Hasler"
+    ],
+    "locator": "Comments, prime constellation offsets, line 13",
+    "path": "README.md",
+    "prior_credit": "M. F. Hasler stated both constellations in the November 2026 comment on Li Jingtao’s OEIS entry.",
+    "revision": "4169311b73fd1d65f190248a4de8e6069df3b24b",
+    "sha256": "c140c3353564d275788af58e3da59ccd358983cc63fc8b14e18bfa4875fca948"
+  },
+  "source_digest": "c140c3353564d275788af58e3da59ccd358983cc63fc8b14e18bfa4875fca948",
+  "sources": {
+    "README.md": {
+      "sha256": "c140c3353564d275788af58e3da59ccd358983cc63fc8b14e18bfa4875fca948"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef strictDoubleTwinPrimeEye (k n₁ n₂ : ℕ) : Prop :=\n  k < n₁ ∧ (n₂ = n₁ + k + 1 ∨ n₂ + 1 = n₁ + k) ∧\n    Nat.Prime (n₁ - 1) ∧ Nat.Prime (n₁ + 1) ∧ Nat.Prime (n₁ - k) ∧\n    Nat.Prime (n₁ + k) ∧ Nat.Prime (n₂ - 1) ∧ Nat.Prime (n₂ + 1) ∧\n    Nat.Prime (n₂ - k) ∧ Nat.Prime (n₂ + k)\n\ndef downLeftPrimes (p k : ℕ) : Prop :=\n  Nat.Prime p ∧ Nat.Prime (p + k - 1) ∧ Nat.Prime (p + k + 1) ∧\n    Nat.Prime (p + 2 * k - 2) ∧ Nat.Prime (p + 2 * k) ∧\n    Nat.Prime (p + 3 * k - 1)\n\ndef downRightPrimes (p k : ℕ) : Prop :=\n  Nat.Prime p ∧ Nat.Prime (p + k - 1) ∧ Nat.Prime (p + k + 1) ∧\n    Nat.Prime (p + 2 * k) ∧ Nat.Prime (p + 2 * k + 2) ∧\n    Nat.Prime (p + 3 * k + 1)\n\ndef wishpool_target_prop : Prop :=\n  ∀ k p : ℕ, 5 ≤ k → 0 < p →\n    (strictDoubleTwinPrimeEye k (p + k) (p + 2 * k - 1) ↔ downLeftPrimes p k) ∧\n    (strictDoubleTwinPrimeEye k (p + k) (p + 2 * k + 1) ↔ downRightPrimes p k)\n",
+    "state": "preparing",
+    "target_digest": "862feaa630172930b1065dcdd83cec405be7cb46c1b4b43701a834bbea69d821"
+  },
+  "target_id": "proposition"
+}
