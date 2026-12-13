@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-203805-ABE5-DoubleTwinPrimeEyeConstellationOffsets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "862feaa630172930b1065dcdd83cec405be7cb46c1b4b43701a834bbea69d821",
+      "source": {
+        "revision": "4169311b73fd1d65f190248a4de8e6069df3b24b",
+        "path": "README.md",
+        "sha256": "c140c3353564d275788af58e3da59ccd358983cc63fc8b14e18bfa4875fca948",
+        "authors": [
+          "M. F. Hasler"
+        ],
+        "locator": "Comments, prime constellation offsets, line 13",
+        "prior_credit": "M. F. Hasler stated both constellations in the November 2026 comment on Li Jingtao’s OEIS entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $k\\ge5$ and $p>0$, with smaller center $n_1=p+k$. For the larger center $p+2k-1$, the eye conditions hold exactly when every number in $p+\\{0,k-1,k+1,2k-2,2k,3k-1\\}$ is prime. For the larger center $p+2k+1$, the same equivalence holds for $p+\\{0,k-1,k+1,2k,2k+2,3k+1\\}$.",
+          "title": "Prime constellation offsets of strict double twin prime eyes",
+          "value": "The equivalences reduce the search in both orientations to six primality checks per candidate."
+        },
+        "zh": {
+          "statement": "设 $k\\ge5$、$p>0$，较小中心为 $p+k$。当较大中心为 $p+2k-1$ 时，图形条件等价于 $p+\\{0,k-1,k+1,2k-2,2k,3k-1\\}$ 中每个数均为素数。当较大中心为 $p+2k+1$ 时，图形条件等价于 $p+\\{0,k-1,k+1,2k,2k+2,3k+1\\}$ 中每个数均为素数。",
+          "title": "严格双孪生素数图形的素数组偏移",
+          "value": "两个等价关系将每个方向的候选图形化为六项素数检查。"
+        }
+      }
+    }
+  }
 }
