@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "宽度五满足所有自然减法约束。不要求最小邻点大于五，因为十三宽度给出边界例。",
+      "clause": "source-1",
+      "conclusion": "左向重复较小中心减一和加宽两项，右向重复较小中心加一和加宽两项，故各只需六项。",
+      "definitions": "较小中心等于最小邻点加宽度。把两个较大中心代入左右减一、加一、减宽、加宽的邻点。",
+      "dependencies": "代入和整理自然数加减即可推导，素性谓词在相等的自然数上保持。无需任何模限制。",
+      "hypotheses": "宽度至少五且最小候选邻点为正。减法的被减数均足够大，合法图形的最小邻点由素性保证。",
+      "nonvacuity": "最小邻点五、宽度十三的左向实例，以及最小邻点七、宽度十一的右向实例，都逐项核验。",
+      "quantifiers": "任意自然数宽度和正的最小候选邻点各给出两个独立等价式，分别对应两种对角方向。",
+      "scope_and_credit": "原版第十三行把两组偏移归于 M. F. Hasler。其等价式可以独立于大中心定理验证。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d200eaae88f59b8867a851e5bcdb8c0f2c8dec915b7f587526d3536aac5209c4",
+  "repository": "lean4human/L4H-20261213-203805-ABE5-DoubleTwinPrimeEyeConstellationOffsets",
+  "reviewer_operation": "site-review--04i5g_n5VstslF3OkEplx-G-eIpcdS7kRPgI_1VHgg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第十三行两方向的偏移顺序正确。左边重复较小中心减一与较小中心加列宽，右边重复较小中心加一与较小中心加列宽。十三的例子也满足左向等价。 已核对固定版的原句、上下文以及该条发布稿件和 Lean 的对应关系。",
+  "source_digest": "c140c3353564d275788af58e3da59ccd358983cc63fc8b14e18bfa4875fca948",
+  "target_id": "proposition"
+}
